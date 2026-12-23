@@ -34,7 +34,7 @@ jobs:
           gh api "repos/${GITHUB_REPOSITORY}/actions/caches?per_page=100" > rest-caches.json 2>rest-caches.err || true
           head -c 4000 rest-caches.json || true
           head -c 500 rest-caches.err || true
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: probe-results-${{ github.run_id }}-${{ github.run_attempt }}

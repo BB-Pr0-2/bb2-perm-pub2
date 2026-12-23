@@ -58,7 +58,7 @@ jobs:
           d['attestation'] = {'id': os.environ.get('ATT_ID'), 'url': os.environ.get('ATT_URL'), 'digest': 'sha256:' + hashlib.sha256(open('subject.txt','rb').read()).hexdigest()}
           json.dump(d, open('seed-pub2.json', 'w'), indent=1); print(d['attestation'])
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: seed-pub2
           path: seed-pub2.json
