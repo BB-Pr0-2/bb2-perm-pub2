@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run cache twirp probe
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         env:
           PROBE_PLAN: ${{ inputs.plan }}
           PROBE_LABEL: ${{ inputs.label }}
