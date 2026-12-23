@@ -1,0 +1,5 @@
+{
+  "name": "w151-dpb",
+  "version": "1.0.0",
+  "dependencies": { "lodash": "4.17.20" }
+}
