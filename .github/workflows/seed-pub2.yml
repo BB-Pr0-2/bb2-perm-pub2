@@ -43,7 +43,7 @@ jobs:
           PY
       - name: make attestation subject
         run: printf 'bb2-perm-pub2 attestation subject %s\n' "$GITHUB_RUN_ID" > subject.txt && sha256sum subject.txt
-      - uses: actions/attest-build-provenance@v2
+      - uses: actions/attest-build-provenance@v4
         id: att
         with:
           subject-path: subject.txt
